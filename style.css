@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(234, 82, 82);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    text-align:center ;
+}
+#titulo-principal {
+    color: rgb(148, 37, 37);
+    font-size: 36px;
+    text-align: center;
+}
+h2, h3 {
+    color:rgb(121, 8, 8);
+    margin-top: 20px;
+    text-align: center;
+}
+.poster {
+    margin: 20px;
+    border: 3px solid #2d0303;
+    border-radius: 10px;
+    width: 334px;
+}
+.poster2 {
+    margin: 20px;
+    border: 3px solid #450202;
+    border-radius: 10px;
+    width: 400px;
+}
+a {
+    color:#450202;
+    text-decoration: none;
+
+}
+a:hover{
+    text-decoration: underline;
+}
+
+footer{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
