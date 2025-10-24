@@ -1,1 +1,2 @@
 # Pagina-web
+página web (HTML e CSS) dedicada ao filme de terror "Invocação do Mal 4", informações como o título, uma sinopse parcial, motivos para assistir (Efeitos emocionantes, Suspense, Trilha sonora inesquecível), com um link para o trailer oficial no YouTube e o crédito de autora (Desenvolvido por Emanuely Bernardes - 2025). O estilo (CSS) aplica um tema de cores quentes e escuras (tons de vermelho e vinho), com texto centralizado e elementos de design como bordas arredondadas, para criar uma atmosfera que remete ao gênero de terror.
